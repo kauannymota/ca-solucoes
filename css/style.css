@@ -1239,7 +1239,29 @@ button {
    CELULAR
 ========================================================= */
 
-@media (max-width: 600px) {
+@media (max-width: 800px) {
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 22px;
+        padding: 25px;
+        background: var(--black);
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .menu-button {
+        display: block;
+    }
+}@media (max-width: 600px) {
 
     .section {
 
