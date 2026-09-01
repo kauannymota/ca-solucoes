@@ -6,8 +6,6 @@
 
     --black: #000000;
 
-    --black-light: #000000;
-
     --dark-blue: #071525;
 
     --blue-dark: #0b2b59;
@@ -53,9 +51,9 @@ body {
 
     font-family: Arial, Helvetica, sans-serif;
 
-    background: #000000;
+    background: var(--black);
 
-    color: #ffffff;
+    color: var(--white);
 
     line-height: 1.6;
 
@@ -125,7 +123,7 @@ button {
         var(--blue-light)
     );
 
-    color: white;
+    color: var(--white);
 
     padding: 15px 25px;
 
@@ -184,7 +182,7 @@ button {
 
     z-index: 1000;
 
-    background: #000000;
+    background: var(--black);
 
     border-bottom: 1px solid var(--border);
 
@@ -192,6 +190,8 @@ button {
 
 
 .header-container {
+
+    position: relative;
 
     height: 78px;
 
@@ -275,7 +275,7 @@ button {
 
     border: none;
 
-    color: white;
+    color: var(--white);
 
     font-size: 28px;
 
@@ -476,7 +476,7 @@ button {
 
 .services {
 
-    background: #000000;
+    background: var(--black);
 
 }
 
@@ -655,7 +655,7 @@ button {
 
 .about {
 
-    background: #000000;
+    background: var(--black);
 
 }
 
@@ -837,7 +837,7 @@ button {
 
 .cta-text h2 span {
 
-    color: white;
+    color: var(--white);
 
 }
 
@@ -864,7 +864,7 @@ button {
 
 .contact {
 
-    background: #000000;
+    background: var(--black);
 
 }
 
@@ -1001,7 +1001,7 @@ button {
 
 .footer {
 
-    background: #000000;
+    background: var(--black);
 
     border-top: 1px solid var(--border);
 
@@ -1166,6 +1166,8 @@ button {
 
     .nav {
 
+        display: none;
+
         position: absolute;
 
         top: 72px;
@@ -1174,17 +1176,15 @@ button {
 
         width: 100%;
 
-        padding: 25px;
-
-        background: #000000;
-
-        border-bottom: 1px solid var(--border);
-
         flex-direction: column;
 
-        display: none;
-
         gap: 22px;
+
+        padding: 25px;
+
+        background: var(--black);
+
+        border-bottom: 1px solid var(--border);
 
     }
 

@@ -84,6 +84,7 @@
             <nav
                 class="nav"
                 id="nav"
+                aria-label="Menu principal"
             >
 
                 <a href="#inicio">
@@ -115,10 +116,12 @@
                 class="menu-button"
                 id="menu-button"
                 aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav"
                 type="button"
             >
 
-                ☰
+                <span aria-hidden="true">☰</span>
 
             </button>
 
@@ -722,7 +725,7 @@
              CTA AZUL
         ================================================== -->
 
-        <section class="cta">
+        <section class="cta" aria-label="Chamada para ação">
 
             <div class="container cta-content">
 
