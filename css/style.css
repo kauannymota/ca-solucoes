@@ -266,6 +266,12 @@ button {
 
     height: auto;
 
+    max-height: 62px;
+
+    object-fit: contain;
+
+    object-position: left center;
+
 }
 
 
@@ -1214,6 +1220,10 @@ h3::after {
 
     width: 100%;
 
+    height: auto;
+
+    object-fit: contain;
+
 }
 
 
@@ -1550,6 +1560,10 @@ h3::after {
 
     width: 100%;
 
+    height: auto;
+
+    object-fit: contain;
+
 }
 
 
@@ -1771,6 +1785,12 @@ h3::after {
     .logo {
 
         width: 155px;
+
+    }
+
+    .logo img {
+
+        max-height: 54px;
 
     }
 
